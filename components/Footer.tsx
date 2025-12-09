@@ -5,7 +5,8 @@ import { siteConfig } from '@/config/site'
 const footerLinks = {
   quick: siteConfig.nav,
   services: [
-    { href: '/#servicos', label: 'Pacote Start' },
+    { href: '/#servicos', label: 'Landing Page' },
+    { href: '/#servicos', label: 'Sites Institucionais' },
     { href: '/#servicos', label: 'Pacote Pro' },
     { href: '/#servicos', label: 'Manutenção' },
   ],

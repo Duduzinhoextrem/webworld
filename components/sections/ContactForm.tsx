@@ -94,7 +94,8 @@ export default function ContactForm() {
             className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-lg text-white focus:outline-none focus:border-primary-300 transition-colors"
           >
             <option value="">Selecione um serviço</option>
-            <option value="Sites Institucionais">Sites Institucionais (Start)</option>
+            <option value="Landing Page">Landing Page</option>
+            <option value="Sites Institucionais">Sites Institucionais</option>
             <option value="Pacote Pro">Pacote Pro (Completo)</option>
             <option value="Manutenção">Manutenção de Site</option>
             <option value="Outro">Outro</option>
